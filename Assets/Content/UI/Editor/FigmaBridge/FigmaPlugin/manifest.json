@@ -1,0 +1,19 @@
+{
+  "name": "Unity Figma Bridge Importer v18734",
+  "id": "1478965320198467215",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": [
+    "figma"
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "http://localhost:18733"
+    ],
+    "reasoning": "Connects to the Unity Editor on localhost to import the latest exported UI prefab package.",
+    "devAllowedDomains": [
+      "http://localhost:18733"
+    ]
+  }
+}

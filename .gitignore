@@ -1,0 +1,26 @@
+﻿# Unity / OS noise
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Figma Bridge generated packages
+Assets/Content/UI/FigmaBridgeExports/
+Assets/Content/UI/FigmaBridgeImports/
+Assets/Content/UI/FigmaBridgeCommands/*.response.json
+Assets/Content/UI/FigmaBridgeCommands/*.request.json
